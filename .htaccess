@@ -1,0 +1,5 @@
+# Contoh .htaccess sederhana untuk keamanan di Apache
+Options -Indexes
+<FilesMatch "config.php">
+  Require all denied
+</FilesMatch>
